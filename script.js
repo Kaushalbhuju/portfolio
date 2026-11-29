@@ -1,120 +1,88 @@
 /* =====================================================
-   ORGANIC / FLUID — Portfolio Script
-   Kaushal Bhuju · 2026
+   KAUSHAL BHUJU — Portfolio Script
    ===================================================== */
 
 'use strict';
 
-/* ===== CUSTOM CURSOR ===== */
-const cursor    = document.getElementById('cursor');
-const cursorRing = document.getElementById('cursorRing');
+/* ===== CONFIGURABLE DATA ARRAYS ===== */
+const ROLES = [
+  'Python & Django Developer',
+  'Backend & Web Application Developer',
+  'Linux VPS & Deployment Specialist'
+];
 
-if (window.innerWidth > 768 && cursor && cursorRing) {
-  let mx = 0, my = 0, rx = 0, ry = 0;
-
-  document.addEventListener('mousemove', e => {
-    mx = e.clientX; my = e.clientY;
-    cursor.style.left    = mx + 'px';
-    cursor.style.top     = my + 'px';
-  });
-
-  // Smooth ring follow
-  (function ringFollow() {
-    rx += (mx - rx) * 0.12;
-    ry += (my - ry) * 0.12;
-    cursorRing.style.left = rx + 'px';
-    cursorRing.style.top  = ry + 'px';
-    requestAnimationFrame(ringFollow);
-  })();
-
-  document.querySelectorAll('a, button, .pf-btn, .tech-tag, .proj-card, input, select, textarea').forEach(el => {
-    el.addEventListener('mouseenter', () => {
-      cursor.classList.add('hovered');
-      cursorRing.classList.add('hovered');
-    });
-    el.addEventListener('mouseleave', () => {
-      cursor.classList.remove('hovered');
-      cursorRing.classList.remove('hovered');
-    });
-  });
-}
-
-/* ===== NAVBAR ===== */
+/* ===== NAVBAR & MOBILE MENU ===== */
 const navbar    = document.getElementById('navbar');
 const hamburger = document.getElementById('hamburger');
 const navLinks  = document.getElementById('navLinks');
 
 window.addEventListener('scroll', () => {
-  navbar.classList.toggle('scrolled', window.scrollY > 40);
+  navbar?.classList.toggle('scrolled', window.scrollY > 20);
 }, { passive: true });
 
 hamburger?.addEventListener('click', () => {
-  hamburger.classList.toggle('open');
-  navLinks.classList.toggle('open');
+  const isOpen = hamburger.classList.toggle('open');
+  navLinks?.classList.toggle('open', isOpen);
+  hamburger.setAttribute('aria-expanded', String(isOpen));
 });
 
 navLinks?.querySelectorAll('.nav-link').forEach(link => {
   link.addEventListener('click', () => {
-    hamburger.classList.remove('open');
-    navLinks.classList.remove('open');
+    hamburger?.classList.remove('open');
+    navLinks?.classList.remove('open');
+    hamburger?.setAttribute('aria-expanded', 'false');
   });
 });
 
+/* ===== TYPING EFFECT ===== */
+const typedEl = document.getElementById('typedRole');
+if (typedEl && ROLES.length) {
+  let roleIdx = 0;
+  let charIdx = ROLES[0].length;
+  let deleting = true;
+
+  const tick = () => {
+    const current = ROLES[roleIdx];
+    if (deleting) {
+      charIdx--;
+      typedEl.textContent = current.slice(0, charIdx);
+      if (charIdx === 0) {
+        deleting = false;
+        roleIdx = (roleIdx + 1) % ROLES.length;
+        setTimeout(tick, 400);
+        return;
+      }
+      setTimeout(tick, 35);
+    } else {
+      charIdx++;
+      typedEl.textContent = current.slice(0, charIdx);
+      if (charIdx === current.length) {
+        deleting = true;
+        setTimeout(tick, 2200);
+        return;
+      }
+      setTimeout(tick, 60);
+    }
+  };
+
+  setTimeout(tick, 2000);
+}
+
 /* ===== SCROLL REVEAL ===== */
 const reveals = document.querySelectorAll('.reveal');
-
 const revealObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      const el = entry.target;
-      const delay = el.style.getPropertyValue('--delay') || '0s';
-      el.style.transitionDelay = delay;
-      el.classList.add('visible');
-      revealObserver.unobserve(el);
-    }
+    if (!entry.isIntersecting) return;
+    entry.target.classList.add('visible');
+    revealObserver.unobserve(entry.target);
   });
-}, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+}, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
 
 reveals.forEach(el => revealObserver.observe(el));
 
-/* ===== COUNTER ANIMATION ===== */
-const statNums = document.querySelectorAll('.stat-num');
-
-const counterObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const el     = entry.target;
-    const target = parseInt(el.dataset.target, 10);
-    let current  = 0;
-    const step   = Math.max(1, Math.floor(target / 50));
-    const timer  = setInterval(() => {
-      current = Math.min(current + step, target);
-      el.textContent = current;
-      if (current >= target) clearInterval(timer);
-    }, 35);
-    counterObserver.unobserve(el);
-  });
-}, { threshold: 0.5 });
-
-statNums.forEach(n => counterObserver.observe(n));
-
-/* ===== SKILL BAR ANIMATION ===== */
-const skillFills = document.querySelectorAll('.skill-fill');
-
-const skillObserver = new IntersectionObserver((entries) => {
-  entries.forEach(entry => {
-    if (!entry.isIntersecting) return;
-    const fill = entry.target;
-    fill.style.width = fill.dataset.w + '%';
-    skillObserver.unobserve(fill);
-  });
-}, { threshold: 0.4 });
-
-skillFills.forEach(f => skillObserver.observe(f));
-
 /* ===== PROJECT FILTER ===== */
-const pfBtns   = document.querySelectorAll('.pf-btn');
-const projCards = document.querySelectorAll('.proj-card');
+const pfBtns    = document.querySelectorAll('.pf-btn');
+const projCards = document.querySelectorAll('.project-card');
 
 pfBtns.forEach(btn => {
   btn.addEventListener('click', () => {
@@ -124,89 +92,59 @@ pfBtns.forEach(btn => {
 
     projCards.forEach(card => {
       const match = filter === 'all' || card.dataset.category === filter;
-      card.style.transition = 'opacity .35s, transform .35s';
-      if (match) {
-        card.style.display = '';
-        setTimeout(() => { card.style.opacity = '1'; card.style.transform = ''; }, 10);
-      } else {
-        card.style.opacity  = '0';
-        card.style.transform = 'translateY(12px)';
-        setTimeout(() => { card.style.display = 'none'; }, 360);
-      }
+      card.style.display = match ? '' : 'none';
     });
   });
 });
+
+/* ===== GITHUB CONTRIBUTION GRID ===== */
+const contribGrid = document.getElementById('contribGrid');
+if (contribGrid) {
+  const levels = [0, 1, 2, 0, 3, 2, 1, 4, 2, 1, 0, 2, 3, 4, 2, 1, 3, 2, 0, 1];
+  for (let i = 0; i < 100; i++) {
+    const cell = document.createElement('div');
+    const lvl = levels[(i * 7 + (i % 5)) % levels.length];
+    cell.className = 'c-cell' + (lvl > 0 ? ` c-${lvl}` : '');
+    contribGrid.appendChild(cell);
+  }
+}
 
 /* ===== CONTACT FORM ===== */
 const contactForm = document.getElementById('contactForm');
-
 contactForm?.addEventListener('submit', e => {
   e.preventDefault();
   const btn = contactForm.querySelector('.btn-submit');
-  const originalHTML = btn.innerHTML;
+  const original = btn.innerHTML;
 
-  btn.innerHTML = '<span>Sending…</span><i class="fas fa-circle-notch fa-spin"></i>';
-  btn.disabled  = true;
+  btn.innerHTML = '<span>Sending...</span><i class="fas fa-circle-notch fa-spin" aria-hidden="true"></i>';
+  btn.disabled = true;
 
   setTimeout(() => {
-    btn.innerHTML = '<span>Message Sent!</span><i class="fas fa-check"></i>';
-    btn.style.background = 'linear-gradient(135deg,#059669,#065f46)';
+    btn.innerHTML = '<span>Message Sent</span><i class="fas fa-check" aria-hidden="true"></i>';
+    btn.style.background = '#059669';
 
     setTimeout(() => {
-      btn.innerHTML = originalHTML;
+      btn.innerHTML = original;
       btn.style.background = '';
-      btn.disabled  = false;
+      btn.disabled = false;
       contactForm.reset();
-    }, 2800);
-  }, 1600);
+    }, 2600);
+  }, 1000);
 });
 
-/* ===== SMOOTH ANCHOR SCROLL ===== */
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    const href = this.getAttribute('href');
-    if (href === '#') return;
-    const target = document.querySelector(href);
-    if (target) {
-      e.preventDefault();
-      target.scrollIntoView({ behavior: 'smooth' });
-    }
-  });
-});
-
-/* ===== HERO PARALLAX (subtle) ===== */
-const blobs = document.querySelectorAll('.blob');
-let ticking = false;
-
-window.addEventListener('scroll', () => {
-  if (!ticking) {
-    requestAnimationFrame(() => {
-      const y = window.scrollY;
-      blobs.forEach((blob, i) => {
-        const speed = (i % 2 === 0) ? 0.08 : -0.06;
-        blob.style.transform = `translateY(${y * speed}px)`;
-      });
-      ticking = false;
-    });
-    ticking = true;
-  }
-}, { passive: true });
-
-/* ===== ACTIVE NAV LINK (scroll spy) ===== */
-const sections = document.querySelectorAll('section[id]');
+/* ===== SCROLL SPY ===== */
+const sections   = document.querySelectorAll('section[id], header[id]');
 const navLinkEls = document.querySelectorAll('.nav-link');
 
 const spyObserver = new IntersectionObserver((entries) => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
+      const id = entry.target.id;
       navLinkEls.forEach(link => {
-        link.classList.toggle(
-          'active',
-          link.getAttribute('href') === '#' + entry.target.id
-        );
+        link.classList.toggle('active', link.getAttribute('href') === '#' + id);
       });
     }
   });
-}, { rootMargin: '-40% 0px -40% 0px' });
+}, { rootMargin: '-40% 0px -45% 0px' });
 
 sections.forEach(s => spyObserver.observe(s));

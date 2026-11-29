@@ -3,580 +3,614 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Kaushal Bhuju — Python Developer who grows elegant systems, crafts intelligent backends, and breathes life into ideas through code.">
-  <title>Kaushal Bhuju · Python Developer</title>
+  <title>Kaushal Bhuju — Python &amp; Django Developer | Backend &amp; Web Application Developer</title>
+  <meta name="description" content="Portfolio of Kaushal Bhuju, Python & Django Developer in Bhaktapur, Nepal. Building reliable database-driven web applications, workflow systems, and Linux VPS deployments.">
+  <meta name="keywords" content="Kaushal Bhuju, Python Developer, Django Developer, Backend Developer, Web Application Developer, PostgreSQL, Linux VPS, Nepal">
+  <link rel="canonical" href="https://www.kaushalbhuju.com.np/">
 
-  <!-- Fonts -->
+  <!-- Open Graph -->
+  <meta property="og:title" content="Kaushal Bhuju — Python &amp; Django Developer">
+  <meta property="og:description" content="Backend & Web Application Developer building database-driven business applications with Python, Django, PostgreSQL, and Linux.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.kaushalbhuju.com.np/">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;500;600;700;800;900&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
 
-  <!-- ===== NAV ===== -->
-  <nav class="navbar" id="navbar">
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" aria-label="Primary navigation">
     <div class="nav-inner">
       <a href="#hero" class="nav-logo">
-        <span class="logo-blob"></span>
-        KB<span class="logo-dot">.</span>
+        <span class="logo-mark">KB</span>
+        <span>Kaushal Bhuju</span>
       </a>
       <ul class="nav-links" id="navLinks">
         <li><a href="#about" class="nav-link">About</a></li>
-        <li><a href="#services" class="nav-link">Services</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#opensource" class="nav-link">Open Source</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
       </ul>
-      <a href="#contact" class="nav-cta btn-pill">Let's Talk</a>
-      <button class="hamburger" id="hamburger" aria-label="Menu">
-        <span></span><span></span><span></span>
-      </button>
+      <div class="nav-actions">
+        <a href="resume.html" class="btn-nav">Resume</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
     </div>
   </nav>
 
-  <!-- ===== HERO ===== -->
-  <section class="hero" id="hero">
-    <!-- Animated blob canvas -->
-    <div class="blob-bg">
-      <div class="blob blob-1"></div>
-      <div class="blob blob-2"></div>
-      <div class="blob blob-3"></div>
-      <div class="blob blob-4"></div>
-    </div>
-
-    <div class="hero-content">
-      <span class="hero-eyebrow reveal">Python Developer &amp; System Architect</span>
-      <h1 class="hero-title reveal">
-        I <em>grow</em><br>
-        digital ecosystems<br>
-        <span class="hero-title-accent">from seed to scale.</span>
-      </h1>
-      <p class="hero-desc reveal">
-        Crafting intelligent backends, automation pipelines, and full-stack solutions
-        with Python — where logic meets artistry.
-      </p>
-      <div class="hero-actions reveal">
-        <a href="#projects" class="btn-primary">
-          <span>See My Work</span>
-          <i class="fas fa-arrow-right"></i>
-        </a>
-        <a href="#contact" class="btn-ghost">Start a Project</a>
-      </div>
-      <div class="hero-badges reveal">
-        <span class="badge"><i class="fab fa-python"></i> Python</span>
-        <span class="badge"><i class="fas fa-server"></i> Django · FastAPI</span>
-        <span class="badge"><i class="fas fa-database"></i> PostgreSQL · Redis</span>
-        <span class="badge"><i class="fab fa-docker"></i> Docker</span>
-      </div>
-    </div>
-
-    <div class="hero-scroll">
-      <div class="scroll-worm"></div>
-      <span>Scroll</span>
-    </div>
-  </section>
-
-  <!-- ===== WAVE DIVIDER ===== -->
-  <div class="wave-divider wave-top">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-      <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--surface)"/>
-    </svg>
-  </div>
-
-  <!-- ===== ABOUT ===== -->
-  <section class="section about" id="about">
-    <div class="container">
-      <div class="about-grid">
-        <div class="about-visual reveal">
-          <div class="about-morph-frame">
-            <div class="morph-shape"></div>
-            <div class="about-avatar">
-              <i class="fas fa-seedling"></i>
-            </div>
+  <main id="main-content">
+    <!-- ===== 1. HERO SECTION ===== -->
+    <header class="hero" id="hero">
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="status-pill reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to Backend &amp; Django Opportunities · Bhaktapur, Nepal</span>
           </div>
-          <div class="about-floats">
-            <div class="float-chip float-chip-1"><i class="fab fa-python"></i> 8 yrs</div>
-            <div class="float-chip float-chip-2"><i class="fas fa-check-circle"></i> 25+ projects</div>
-            <div class="float-chip float-chip-3"><i class="fas fa-globe"></i> Remote-ready</div>
+
+          <h1 class="hero-title reveal">
+            Hi, I'm <span class="text-gradient">Kaushal Bhuju</span>
+          </h1>
+
+          <div class="hero-role-line reveal" aria-live="polite">
+            <span class="role-prompt">$</span>
+            <span id="typedRole">Python &amp; Django Developer</span>
+            <span class="type-cursor" aria-hidden="true"></span>
           </div>
-        </div>
-        <div class="about-text reveal">
-          <div class="section-label">01 · About Me</div>
-          <h2>Code that <em>breathes</em>,<br>systems that <em>grow</em>.</h2>
-          <p>
-            I'm Kaushal Bhuju — a full-stack Python developer with a philosophy rooted in organic growth.
-            I believe the best software isn't built mechanically; it's cultivated, iterated upon,
-            and shaped with care like a living thing.
+
+          <p class="hero-desc reveal">
+            Backend and web application developer focused on building useful, reliable,
+            database-driven business applications with Python, Django, PostgreSQL, and Linux VPS infrastructure.
           </p>
-          <p>
-            From high-throughput Django backends to AI-powered automation pipelines, I architect
-            systems that are resilient, readable, and genuinely enjoyable to work with.
-            When I'm not writing code, I'm behind a camera or sketching interface concepts.
-          </p>
-          <div class="about-stats">
-            <div class="stat-item">
-              <span class="stat-num" data-target="25">0</span><span class="stat-plus">+</span>
-              <span class="stat-lbl">Projects</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-target="8">0</span><span class="stat-plus">+</span>
-              <span class="stat-lbl">Years Coding</span>
-            </div>
-            <div class="stat-item">
-              <span class="stat-num" data-target="15">0</span><span class="stat-plus">+</span>
-              <span class="stat-lbl">Happy Clients</span>
-            </div>
+
+          <div class="hero-actions reveal">
+            <a href="#projects" class="btn-primary">
+              <span>View Projects</span>
+              <i class="fas fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="resume.html" class="btn-secondary">
+              <i class="fas fa-file-arrow-down" aria-hidden="true"></i>
+              <span>Download Resume</span>
+            </a>
+          </div>
+
+          <div class="hero-socials reveal">
+            <a href="https://github.com/Kaushalbhuju" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="GitHub Profile">
+              <i class="fab fa-github" aria-hidden="true"></i> GitHub
+            </a>
+            <a href="mailto:kaushalbhuju467@gmail.com" class="social-link" aria-label="Send Email">
+              <i class="fas fa-envelope" aria-hidden="true"></i> Email
+            </a>
+            <a href="https://www.kaushalbhuju.com.np" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Personal Website">
+              <i class="fas fa-globe" aria-hidden="true"></i> Website
+            </a>
           </div>
         </div>
+
+        <!-- Terminal Decoration -->
+        <aside class="terminal-card reveal" aria-label="Developer profile summary in terminal format">
+          <div class="terminal-top">
+            <div class="term-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="term-title">kaushal@vps:~/portfolio</span>
+          </div>
+          <div class="terminal-body">
+            <div class="term-line"><span class="t-cmd">$</span> python manage.py inspect_developer</div>
+            <div class="term-line"><span class="t-key">name</span>: <span class="t-str">"Kaushal Bhuju"</span></div>
+            <div class="term-line"><span class="t-key">role</span>: <span class="t-str">"Python &amp; Django Developer"</span></div>
+            <div class="term-line"><span class="t-key">current</span>: <span class="t-str">"Aqua Education &amp; Training Academy"</span></div>
+            <div class="term-line"><span class="t-key">database</span>: <span class="t-str">"PostgreSQL, SQLite"</span></div>
+            <div class="term-line"><span class="t-key">deploy</span>: <span class="t-str">"Linux VPS · Gunicorn · Git"</span></div>
+            <div class="term-line"><span class="t-key">education</span>: <span class="t-str">"BCA · Bhaktapur Multiple Campus"</span></div>
+            <div class="term-line t-muted">----------------------------------------</div>
+            <div class="term-line"><span class="t-ok">✓</span> System check identified no issues (0 silenced).</div>
+          </div>
+        </aside>
       </div>
-    </div>
-  </section>
+    </header>
 
-  <!-- ===== SERVICES ===== -->
-  <section class="section services" id="services">
-    <div class="services-bg">
-      <div class="svc-blob svc-blob-a"></div>
-      <div class="svc-blob svc-blob-b"></div>
-    </div>
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="section-label">02 · What I Do</div>
-        <h2>Services that <em>flourish</em></h2>
-        <p class="section-sub">Every solution is grown to fit — no copy-paste templates, no one-size-fits-all.</p>
-      </div>
-      <div class="services-grid">
-        <div class="svc-card reveal" style="--delay:0s">
-          <div class="svc-icon" style="--c:#14b8a6"><i class="fab fa-python"></i></div>
-          <h3>Python Backend</h3>
-          <p>Robust APIs, Django/FastAPI architectures, and scalable server-side logic built to handle growth gracefully.</p>
-          <ul class="svc-list">
-            <li>REST & GraphQL APIs</li>
-            <li>Django / FastAPI / Flask</li>
-            <li>PostgreSQL, Redis, Celery</li>
-          </ul>
-        </div>
-        <div class="svc-card reveal" style="--delay:.1s">
-          <div class="svc-icon" style="--c:#f97316"><i class="fas fa-robot"></i></div>
-          <h3>AI & Automation</h3>
-          <p>Intelligent pipelines that learn, adapt, and reduce manual toil — from OCR systems to LLM-powered workflows.</p>
-          <ul class="svc-list">
-            <li>LLM Integration (OpenAI, Gemini)</li>
-            <li>Document Processing & OCR</li>
-            <li>Workflow Automation</li>
-          </ul>
-        </div>
-        <div class="svc-card reveal" style="--delay:.2s">
-          <div class="svc-icon" style="--c:#a855f7"><i class="fas fa-layer-group"></i></div>
-          <h3>Full-Stack Systems</h3>
-          <p>End-to-end web applications with thoughtful UI, clean React/Next.js frontends, and seamless integrations.</p>
-          <ul class="svc-list">
-            <li>React / Next.js / HTMX</li>
-            <li>Tailwind CSS & component design</li>
-            <li>WebSockets & real-time features</li>
-          </ul>
-        </div>
-        <div class="svc-card reveal" style="--delay:.3s">
-          <div class="svc-icon" style="--c:#ec4899"><i class="fas fa-cloud-upload-alt"></i></div>
-          <h3>DevOps & Deployment</h3>
-          <p>From development to production — containerized, orchestrated, and monitored for reliability at scale.</p>
-          <ul class="svc-list">
-            <li>Docker & Kubernetes</li>
-            <li>CI/CD Pipelines</li>
-            <li>AWS / GCP / DigitalOcean</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+    <!-- ===== 2. ABOUT SECTION (NO PHOTO) ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-text reveal">
+            <div class="section-label">01 / About Me</div>
+            <h2 class="section-title">Building reliable web solutions for real business workflows.</h2>
 
-  <!-- ===== WAVE DIVIDER ===== -->
-  <div class="wave-divider wave-mid">
-    <svg viewBox="0 0 1440 80" preserveAspectRatio="none">
-      <path d="M0,0 C480,80 960,0 1440,60 L1440,80 L0,80 Z" fill="var(--bg)"/>
-    </svg>
-  </div>
+            <div class="about-current">
+              <i class="fas fa-building" aria-hidden="true"></i>
+              <span>Currently working at <strong>Aqua Education and Training Academy Pvt. Ltd.</strong></span>
+            </div>
 
-  <!-- ===== SKILLS ===== -->
-  <section class="section skills" id="skills">
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="section-label">03 · Expertise</div>
-        <h2>The <em>roots</em> run deep</h2>
-      </div>
-      <div class="skills-wrap">
-        <div class="skills-col reveal">
-          <h4 class="skills-cat"><span class="cat-dot" style="background:#14b8a6"></span>Python Ecosystem</h4>
-          <div class="skill-bar-group">
-            <div class="skill-row">
-              <span>Python / Django</span><span class="skill-pct">95%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="95" style="--clr:#14b8a6"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>FastAPI / Flask</span><span class="skill-pct">90%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="90" style="--clr:#14b8a6"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>Celery / Redis</span><span class="skill-pct">85%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="85" style="--clr:#14b8a6"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>SQLAlchemy / ORM</span><span class="skill-pct">88%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="88" style="--clr:#14b8a6"></div></div>
-            </div>
-          </div>
-        </div>
-        <div class="skills-col reveal">
-          <h4 class="skills-cat"><span class="cat-dot" style="background:#f97316"></span>AI & Data</h4>
-          <div class="skill-bar-group">
-            <div class="skill-row">
-              <span>OpenAI / LangChain</span><span class="skill-pct">82%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="82" style="--clr:#f97316"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>Pandas / NumPy</span><span class="skill-pct">80%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="80" style="--clr:#f97316"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>OCR / Document AI</span><span class="skill-pct">78%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="78" style="--clr:#f97316"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>PostgreSQL / Redis</span><span class="skill-pct">87%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="87" style="--clr:#f97316"></div></div>
-            </div>
-          </div>
-        </div>
-        <div class="skills-col reveal">
-          <h4 class="skills-cat"><span class="cat-dot" style="background:#a855f7"></span>Frontend & DevOps</h4>
-          <div class="skill-bar-group">
-            <div class="skill-row">
-              <span>React / Next.js</span><span class="skill-pct">85%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="85" style="--clr:#a855f7"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>Tailwind / HTMX</span><span class="skill-pct">90%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="90" style="--clr:#a855f7"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>Docker / Kubernetes</span><span class="skill-pct">80%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="80" style="--clr:#a855f7"></div></div>
-            </div>
-            <div class="skill-row">
-              <span>Figma / Design</span><span class="skill-pct">78%</span>
-              <div class="skill-track"><div class="skill-fill" data-w="78" style="--clr:#a855f7"></div></div>
-            </div>
-          </div>
-        </div>
-      </div>
+            <p>
+              I am a backend and web application developer with practical experience building and
+              maintaining database-driven business applications using Python and Django. My day-to-day
+              work spans designing structured workflows, managing relational databases, and deploying
+              applications on Linux VPS environments.
+            </p>
+            <p>
+              From translating stakeholder requirements into clean Django models and admin tools
+              to troubleshooting production servers with Gunicorn, I focus on creating dependable
+              software that simplifies operations.
+            </p>
 
-      <!-- Tech tags -->
-      <div class="tech-tags reveal">
-        <span class="tech-tag">Python</span>
-        <span class="tech-tag">Django</span>
-        <span class="tech-tag">FastAPI</span>
-        <span class="tech-tag">React</span>
-        <span class="tech-tag">PostgreSQL</span>
-        <span class="tech-tag">Redis</span>
-        <span class="tech-tag">Docker</span>
-        <span class="tech-tag">Celery</span>
-        <span class="tech-tag">OpenAI</span>
-        <span class="tech-tag">LangChain</span>
-        <span class="tech-tag">WebSockets</span>
-        <span class="tech-tag">AWS</span>
-        <span class="tech-tag">Figma</span>
-        <span class="tech-tag">Tailwind</span>
-        <span class="tech-tag">Git</span>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== PROJECTS ===== -->
-  <section class="section projects" id="projects">
-    <div class="projects-bg">
-      <div class="proj-blob proj-blob-a"></div>
-      <div class="proj-blob proj-blob-b"></div>
-    </div>
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="section-label">04 · Portfolio</div>
-        <h2>Projects that <em>lived</em> and <em>thrived</em></h2>
-      </div>
-      <div class="proj-filter reveal">
-        <button class="pf-btn active" data-filter="all">All</button>
-        <button class="pf-btn" data-filter="backend">Backend</button>
-        <button class="pf-btn" data-filter="fullstack">Full-Stack</button>
-        <button class="pf-btn" data-filter="ai">AI / Automation</button>
-      </div>
-      <div class="proj-grid">
-
-        <div class="proj-card reveal" data-category="ai">
-          <div class="proj-thumb" style="--g1:#0d9488;--g2:#065f46">
-            <i class="fas fa-file-alt"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#14b8a6">AI · Automation</span>
-            <h3>DocuFlow AI</h3>
-            <p>Automated document processing system with OCR, LLM-based field extraction, and DOCX template generation — cutting manual processing time by 90%.</p>
-            <div class="proj-stack">
-              <span>Python</span><span>OpenAI</span><span>OCR</span><span>Django</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card reveal" data-category="fullstack">
-          <div class="proj-thumb" style="--g1:#7c3aed;--g2:#4c1d95">
-            <i class="fas fa-users-cog"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#a855f7">Full-Stack</span>
-            <h3>AQUA Recruitment System</h3>
-            <p>End-to-end recruitment management platform with student registration, JFT exam tracking, certificate generation, and analytics dashboards.</p>
-            <div class="proj-stack">
-              <span>Django</span><span>PostgreSQL</span><span>HTMX</span><span>Celery</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card reveal" data-category="backend">
-          <div class="proj-thumb" style="--g1:#ea580c;--g2:#7c2d12">
-            <i class="fas fa-cloud-sun"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#f97316">Backend</span>
-            <h3>WeatherViz API</h3>
-            <p>High-performance real-time weather analytics backend with Redis caching, WebSocket streams, and D3.js-ready endpoints processing 50k+ req/day.</p>
-            <div class="proj-stack">
-              <span>FastAPI</span><span>Redis</span><span>WebSockets</span><span>PostgreSQL</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card reveal" data-category="ai">
-          <div class="proj-thumb" style="--g1:#0891b2;--g2:#164e63">
-            <i class="fas fa-robot"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#14b8a6">AI · Full-Stack</span>
-            <h3>CodePilot AI</h3>
-            <p>AI-powered code review assistant with real-time linting, PR analysis, and contextual suggestions — deployed as a GitHub App for enterprise teams.</p>
-            <div class="proj-stack">
-              <span>Python</span><span>FastAPI</span><span>OpenAI</span><span>React</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card reveal" data-category="fullstack">
-          <div class="proj-thumb" style="--g1:#db2777;--g2:#831843">
-            <i class="fas fa-shopping-bag"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#ec4899">Full-Stack</span>
-            <h3>Artisan Market</h3>
-            <p>E-commerce platform for independent creators with real-time inventory, Stripe payments, and a machine-learning recommendation engine.</p>
-            <div class="proj-stack">
-              <span>FastAPI</span><span>Next.js</span><span>Stripe</span><span>PostgreSQL</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-        <div class="proj-card reveal" data-category="backend">
-          <div class="proj-thumb" style="--g1:#059669;--g2:#064e3b">
-            <i class="fas fa-video"></i>
-            <div class="proj-glow"></div>
-          </div>
-          <div class="proj-body">
-            <span class="proj-tag" style="--tc:#10b981">Backend</span>
-            <h3>StreamSync</h3>
-            <p>Real-time collaborative video platform with Django Channels, synchronized playback, live chat, and adaptive FFmpeg transcoding pipeline.</p>
-            <div class="proj-stack">
-              <span>Django</span><span>Channels</span><span>FFmpeg</span><span>Redis</span>
-            </div>
-            <div class="proj-links">
-              <a href="#" class="proj-link"><i class="fas fa-external-link-alt"></i> Live</a>
-              <a href="#" class="proj-link"><i class="fab fa-github"></i> Code</a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== TESTIMONIAL / PROCESS ===== -->
-  <section class="section process">
-    <div class="container">
-      <div class="section-head reveal">
-        <div class="section-label">05 · How I Work</div>
-        <h2>My <em>cultivation</em> process</h2>
-      </div>
-      <div class="process-flow">
-        <div class="proc-step reveal" style="--delay:0s">
-          <div class="proc-num">01</div>
-          <div class="proc-icon"><i class="fas fa-seedling"></i></div>
-          <h4>Understand & Seed</h4>
-          <p>Deep discovery to understand your ecosystem — users, goals, constraints. We plant the right seeds before writing a single line.</p>
-        </div>
-        <div class="proc-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
-        <div class="proc-step reveal" style="--delay:.15s">
-          <div class="proc-num">02</div>
-          <div class="proc-icon"><i class="fas fa-drafting-compass"></i></div>
-          <h4>Design & Architect</h4>
-          <p>Schema design, API contracts, and system architecture sketched out before implementation — foundations that hold.</p>
-        </div>
-        <div class="proc-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
-        <div class="proc-step reveal" style="--delay:.3s">
-          <div class="proc-num">03</div>
-          <div class="proc-icon"><i class="fas fa-code-branch"></i></div>
-          <h4>Grow & Iterate</h4>
-          <p>Agile sprints, frequent demos, and rapid feedback loops. The system grows organically, adapting as we learn.</p>
-        </div>
-        <div class="proc-arrow"><i class="fas fa-long-arrow-alt-right"></i></div>
-        <div class="proc-step reveal" style="--delay:.45s">
-          <div class="proc-num">04</div>
-          <div class="proc-icon"><i class="fas fa-rocket"></i></div>
-          <h4>Launch & Tend</h4>
-          <p>Production deployment with monitoring, documentation, and ongoing support. Great software is never truly finished.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===== CONTACT ===== -->
-  <section class="section contact" id="contact">
-    <div class="contact-bg">
-      <div class="cnt-blob cnt-blob-a"></div>
-      <div class="cnt-blob cnt-blob-b"></div>
-    </div>
-    <div class="container">
-      <div class="contact-wrap">
-        <div class="contact-info reveal">
-          <div class="section-label">06 · Contact</div>
-          <h2>Let's <em>grow</em> something<br>remarkable together.</h2>
-          <p>
-            Whether you have a project in mind, a problem to untangle, or just want to talk
-            Python — my inbox is a friendly place.
-          </p>
-          <div class="contact-details">
-            <div class="cnt-item">
-              <div class="cnt-icon"><i class="fas fa-envelope"></i></div>
-              <div>
-                <span class="cnt-label">Email</span>
-                <span class="cnt-val">kaushalbhuju467@gmail.com</span>
+            <div class="about-stats">
+              <div class="stat-card">
+                <div class="stat-val">3+</div>
+                <div class="stat-lbl">Featured Systems</div>
               </div>
-            </div>
-            <div class="cnt-item">
-              <div class="cnt-icon"><i class="fas fa-map-marker-alt"></i></div>
-              <div>
-                <span class="cnt-label">Location</span>
-                <span class="cnt-val">Bhaktapur, Nepal · Remote Worldwide</span>
+              <div class="stat-card">
+                <div class="stat-val">Python</div>
+                <div class="stat-lbl">Primary Ecosystem</div>
               </div>
-            </div>
-            <div class="cnt-item">
-              <div class="cnt-icon"><i class="fas fa-clock"></i></div>
-              <div>
-                <span class="cnt-label">Response Time</span>
-                <span class="cnt-val">Usually within 24 hours</span>
+              <div class="stat-card">
+                <div class="stat-val">BCA</div>
+                <div class="stat-lbl">2020–2024 Graduate</div>
               </div>
             </div>
           </div>
-          <div class="contact-socials">
-            <a href="https://github.com/Kaushalbhuju" class="soc-btn" aria-label="GitHub"><i class="fab fa-github"></i></a>
-            <a href="#" class="soc-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
-            <a href="#" class="soc-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="soc-btn" aria-label="Dribbble"><i class="fab fa-dribbble"></i></a>
+
+          <div class="about-focus-card reveal">
+            <h3><i class="fas fa-layer-group" aria-hidden="true"></i> Engineering Focus</h3>
+            <div class="focus-list">
+              <div class="focus-item">
+                <div class="focus-icon"><i class="fas fa-database" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Database-Backed Workflows</h4>
+                  <p>Designing structured PostgreSQL &amp; SQLite schemas for candidate tracking, admin operations, and reporting.</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon"><i class="fas fa-server" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Linux VPS &amp; Gunicorn Deployment</h4>
+                  <p>Managing production deployments, updates, and server troubleshooting for continuous office availability.</p>
+                </div>
+              </div>
+              <div class="focus-item">
+                <div class="focus-icon"><i class="fas fa-wrench" aria-hidden="true"></i></div>
+                <div>
+                  <h4>Maintenance &amp; Support</h4>
+                  <p>Ongoing application debugging, Django admin organization, and responsive UI refinements.</p>
+                </div>
+              </div>
+            </div>
+            <div class="fun-fact">
+              <i class="fas fa-terminal" aria-hidden="true"></i>
+              <span><strong>Personal touch:</strong> Based in Bhaktapur, Nepal — I enjoy turning messy spreadsheet or paper workflows into clean, automated Django dashboards.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. SKILLS SECTION (ICON GRID, NO PROGRESS BARS) ===== -->
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">02 / Technical Skills</div>
+          <h2 class="section-title">Core technologies &amp; operational stack.</h2>
+          <p class="section-sub">Organized across backend engineering, relational data, frontend implementation, and Linux deployment.</p>
+        </div>
+
+        <div class="skills-categories" id="skillsGrid">
+          <!-- Populated cleanly in HTML & verifiable -->
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fab fa-python" aria-hidden="true"></i> Backend</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fab fa-python" aria-hidden="true"></i><span>Python</span></div>
+              <div class="skill-tile"><i class="fas fa-leaf" aria-hidden="true"></i><span>Django</span></div>
+              <div class="skill-tile"><i class="fas fa-cogs" aria-hidden="true"></i><span>Workflows</span></div>
+              <div class="skill-tile"><i class="fas fa-user-shield" aria-hidden="true"></i><span>Django Admin</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fas fa-database" aria-hidden="true"></i> Database</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fas fa-database" aria-hidden="true"></i><span>PostgreSQL</span></div>
+              <div class="skill-tile"><i class="fas fa-table" aria-hidden="true"></i><span>SQLite</span></div>
+              <div class="skill-tile"><i class="fas fa-project-diagram" aria-hidden="true"></i><span>SQL Modeling</span></div>
+              <div class="skill-tile"><i class="fas fa-search" aria-hidden="true"></i><span>ORM Queries</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fas fa-code" aria-hidden="true"></i> Frontend</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fab fa-html5" aria-hidden="true"></i><span>HTML5</span></div>
+              <div class="skill-tile"><i class="fab fa-css3-alt" aria-hidden="true"></i><span>CSS3</span></div>
+              <div class="skill-tile"><i class="fab fa-js" aria-hidden="true"></i><span>JavaScript</span></div>
+              <div class="skill-tile"><i class="fas fa-mobile-alt" aria-hidden="true"></i><span>Responsive UI</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fab fa-git-alt" aria-hidden="true"></i> Tools &amp; VCS</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fab fa-git-alt" aria-hidden="true"></i><span>Git</span></div>
+              <div class="skill-tile"><i class="fab fa-github" aria-hidden="true"></i><span>GitHub</span></div>
+              <div class="skill-tile"><i class="fas fa-bug" aria-hidden="true"></i><span>Debugging</span></div>
+              <div class="skill-tile"><i class="fas fa-vial" aria-hidden="true"></i><span>Testing</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fab fa-linux" aria-hidden="true"></i> Server &amp; Deployment</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fab fa-linux" aria-hidden="true"></i><span>Linux</span></div>
+              <div class="skill-tile"><i class="fas fa-server" aria-hidden="true"></i><span>VPS Hosting</span></div>
+              <div class="skill-tile"><i class="fas fa-rocket" aria-hidden="true"></i><span>Gunicorn</span></div>
+              <div class="skill-tile"><i class="fas fa-tools" aria-hidden="true"></i><span>Maintenance</span></div>
+            </div>
+          </div>
+
+          <div class="skill-cat-card reveal">
+            <h3 class="skill-cat-title"><i class="fas fa-clipboard-check" aria-hidden="true"></i> Operations</h3>
+            <div class="skill-icon-grid">
+              <div class="skill-tile"><i class="fas fa-headset" aria-hidden="true"></i><span>Tech Support</span></div>
+              <div class="skill-tile"><i class="fas fa-sync-alt" aria-hidden="true"></i><span>System Updates</span></div>
+              <div class="skill-tile"><i class="fas fa-users" aria-hidden="true"></i><span>Stakeholder Sync</span></div>
+              <div class="skill-tile"><i class="fas fa-file-alt" aria-hidden="true"></i><span>Documentation</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. PROJECTS SECTION ===== -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="projects-head reveal">
+          <div>
+            <div class="section-label">03 / Featured Projects</div>
+            <h2 class="section-title">Production systems &amp; web applications.</h2>
+          </div>
+          <div class="proj-filter" role="group" aria-label="Filter projects by category">
+            <button class="pf-btn active" data-filter="all">All</button>
+            <button class="pf-btn" data-filter="management">Management Systems</button>
+            <button class="pf-btn" data-filter="web">Web Apps</button>
           </div>
         </div>
 
-        <form class="contact-form reveal" id="contactForm">
-          <div class="form-row">
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal" data-category="management">
+            <div class="project-mockup mockup-teal">
+              <div class="mockup-top">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-badge">Production · Live</span>
+              </div>
+              <div class="mockup-center">
+                <i class="fas fa-users-cog" aria-hidden="true"></i>
+                <div class="mockup-center-text">sswacademynepal.com · Django + PostgreSQL</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>AQUA Recruitment Management System</h3>
+              <p>Web-based management system built to organize recruitment pipelines, candidate records, and internal office administration.</p>
+              <div class="project-outcome">
+                <strong>Outcome:</strong> Centralized candidate workflows and ongoing Linux VPS production support.
+              </div>
+              <div class="project-tags">
+                <span>Python</span><span>Django</span><span>PostgreSQL</span><span>Linux VPS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://sswacademynepal.com/" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <i class="fas fa-external-link-alt" aria-hidden="true"></i> Live Site
+                </a>
+                <a href="case-studies/aqua-rms.html" class="proj-link primary">
+                  Case Study <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-mockup mockup-indigo">
+              <div class="mockup-top">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-badge">Open Source</span>
+              </div>
+              <div class="mockup-center">
+                <i class="fas fa-laptop-code" aria-hidden="true"></i>
+                <div class="mockup-center-text">Company-Website · Django Admin CMS</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Company Website (IT Solutions)</h3>
+              <p>Modern, responsive corporate website featuring service showcase pages, contact inquiry forms, and Django admin content management.</p>
+              <div class="project-outcome">
+                <strong>Outcome:</strong> Streamlined service presentation and non-technical content updates via Django Admin.
+              </div>
+              <div class="project-tags">
+                <span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Kaushalbhuju/Company-Website" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="case-studies/company-website.html" class="proj-link primary">
+                  Case Study <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal" data-category="web">
+            <div class="project-mockup mockup-sky">
+              <div class="mockup-top">
+                <div class="mockup-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                <span class="mockup-badge">Open Source</span>
+              </div>
+              <div class="mockup-center">
+                <i class="fas fa-book-open" aria-hidden="true"></i>
+                <div class="mockup-center-text">Resource Platform · Recommendations</div>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3>Online Resource Sharing Platform</h3>
+              <p>Educational platform built with Python and Django to streamline academic resource sharing and support automated content recommendations.</p>
+              <div class="project-outcome">
+                <strong>Outcome:</strong> Faster discovery of study materials through categorized uploads and recommendations.
+              </div>
+              <div class="project-tags">
+                <span>Python</span><span>Django</span><span>SQLite</span><span>HTML/CSS</span>
+              </div>
+              <div class="project-links">
+                <a href="https://github.com/Kaushalbhuju/Online-Resource-Sharing-Platform-" target="_blank" rel="noopener noreferrer" class="proj-link">
+                  <i class="fab fa-github" aria-hidden="true"></i> GitHub
+                </a>
+                <a href="case-studies/resource-platform.html" class="proj-link primary">
+                  Case Study <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. OPEN SOURCE & GITHUB SECTION ===== -->
+    <section class="section section-alt" id="opensource">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">04 / Open Source &amp; GitHub</div>
+          <h2 class="section-title">Code repositories &amp; continuous building.</h2>
+        </div>
+
+        <div class="opensource-grid">
+          <div class="gh-card reveal">
+            <div>
+              <div class="gh-card-head">
+                <h3><i class="fab fa-github" aria-hidden="true"></i> Contribution Activity</h3>
+                <a href="https://github.com/Kaushalbhuju" target="_blank" rel="noopener noreferrer" class="btn-secondary" style="padding: 8px 14px; font-size: 0.82rem;">
+                  View GitHub Profile <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </div>
+              <div class="contrib-grid" id="contribGrid" aria-label="GitHub contribution activity grid"></div>
+            </div>
+            <div class="contrib-legend">
+              <span>Consistent Django &amp; Python development</span>
+              <div class="legend-squares" aria-hidden="true">
+                <span>Less</span>
+                <span style="background:#e2e8f0"></span>
+                <span class="c-1"></span>
+                <span class="c-2"></span>
+                <span class="c-3"></span>
+                <span class="c-4"></span>
+                <span>More</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="gh-card reveal">
+            <div class="gh-card-head">
+              <h3><i class="fas fa-code-branch" aria-hidden="true"></i> Notable Repositories</h3>
+            </div>
+            <div class="repo-list">
+              <a href="https://github.com/Kaushalbhuju/Company-Website" target="_blank" rel="noopener noreferrer" class="repo-item">
+                <div>
+                  <h4>Company-Website</h4>
+                  <p>Responsive IT solutions company site with Django admin CMS and contact workflows.</p>
+                </div>
+                <span class="repo-lang">Python / Django</span>
+              </a>
+              <a href="https://github.com/Kaushalbhuju/Online-Resource-Sharing-Platform-" target="_blank" rel="noopener noreferrer" class="repo-item">
+                <div>
+                  <h4>Online-Resource-Sharing-Platform-</h4>
+                  <p>Educational resource sharing web app with automated content recommendations.</p>
+                </div>
+                <span class="repo-lang">Python / Django</span>
+              </a>
+              <a href="https://github.com/Kaushalbhuju" target="_blank" rel="noopener noreferrer" class="repo-item">
+                <div>
+                  <h4>Explore All Repositories</h4>
+                  <p>Browse additional Python utilities, Django experiments, and web projects on GitHub.</p>
+                </div>
+                <span class="repo-lang">@Kaushalbhuju</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. EXPERIENCE & EDUCATION TIMELINE ===== -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <div class="section-label">05 / Experience &amp; Education</div>
+          <h2 class="section-title">Career timeline &amp; academic foundation.</h2>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>IT / Web Application Developer</h3>
+                <div class="timeline-company">Aqua Education and Training Academy Pvt. Ltd.</div>
+              </div>
+              <span class="timeline-meta">01/2026 – Present · Kathmandu, Nepal</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Developed and maintained a Django-based Recruitment Management System supporting internal recruitment and administrative workflows.</li>
+              <li>Implemented database-driven processes for candidate information and recruitment-related activities using Python, Django, and PostgreSQL.</li>
+              <li>Supported application deployment, system updates, and ongoing maintenance on a Linux VPS environment.</li>
+              <li>Collaborated with office stakeholders to translate operational requirements into reliable system features.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>Django</span><span>PostgreSQL</span><span>Linux VPS</span><span>Gunicorn</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot" aria-hidden="true"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>Django Developer Intern</h3>
+                <div class="timeline-company">Neon Multipurpose Solution Pvt. Ltd.</div>
+              </div>
+              <span class="timeline-meta">06/2025 – 12/2026 · Bhaktapur, Nepal</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Developed a modern, responsive company website for an IT solutions provider using Python and Django.</li>
+              <li>Applied HTML, CSS, and JavaScript alongside Django backend views, service pages, and contact forms.</li>
+              <li>Supported Django admin management functionality, content organization, testing, and debugging.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Python</span><span>Django</span><span>HTML</span><span>CSS</span><span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal">
+            <div class="timeline-dot edu" aria-hidden="true"></div>
+            <div class="timeline-head">
+              <div>
+                <h3>Bachelor in Computer Application (BCA)</h3>
+                <div class="timeline-company">Bhaktapur Multiple Campus</div>
+              </div>
+              <span class="timeline-meta">2020 – 2024 · Bhaktapur, Nepal</span>
+            </div>
+            <ul class="timeline-bullets">
+              <li>Completed undergraduate studies in computer applications, software engineering fundamentals, database management systems, and web technologies.</li>
+            </ul>
+            <div class="timeline-tech">
+              <span>Software Engineering</span><span>DBMS</span><span>Web Development</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. CONTACT SECTION ===== -->
+    <section class="section section-alt" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <div class="section-label">06 / Contact</div>
+            <h2 class="section-title">Interested in working together?</h2>
+            <p class="contact-lead">
+              Available for full-time Python &amp; Django developer roles, backend consulting,
+              and custom web application development. I typically respond within 24 hours.
+            </p>
+
+            <div class="contact-list">
+              <div class="cnt-row">
+                <div class="cnt-icon"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+                <div>
+                  <span class="cnt-label">Email</span>
+                  <a href="mailto:kaushalbhuju467@gmail.com" class="cnt-val">kaushalbhuju467@gmail.com</a>
+                </div>
+              </div>
+              <div class="cnt-row">
+                <div class="cnt-icon"><i class="fas fa-phone" aria-hidden="true"></i></div>
+                <div>
+                  <span class="cnt-label">Phone</span>
+                  <a href="tel:+9779742542621" class="cnt-val">+977 9742542621</a>
+                </div>
+              </div>
+              <div class="cnt-row">
+                <div class="cnt-icon"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+                <div>
+                  <span class="cnt-label">Location</span>
+                  <span class="cnt-val">Bhaktapur, Nepal · Open to Remote</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form reveal" id="contactForm">
+            <div class="form-row">
+              <div class="form-field">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" name="name" placeholder="Full name" required>
+              </div>
+              <div class="form-field">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@company.com" required>
+              </div>
+            </div>
             <div class="form-field">
-              <label for="name">Your Name</label>
-              <input type="text" id="name" placeholder="e.g. Hair Bahadhur " required>
+              <label for="inquiry">Inquiry Type</label>
+              <select id="inquiry" name="inquiry">
+                <option value="Full-Time Role">Full-Time Backend / Django Role</option>
+                <option value="Freelance Project">Freelance Web Application</option>
+                <option value="Consulting">Technical Support / Maintenance</option>
+              </select>
             </div>
             <div class="form-field">
-              <label for="email">Email Address</label>
-              <input type="email" id="email" placeholder="hari@companyz.com" required>
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your role, project, or workflow requirements..." required></textarea>
             </div>
-          </div>
-          <div class="form-field">
-            <label for="subject">Subject</label>
-            <input type="text" id="subject" placeholder="What's this about?">
-          </div>
-          <div class="form-field">
-            <label for="budget">Project Budget</label>
-            <select id="budget">
-              <!-- <option value="">Select a range...</option> -->
-              <!-- <option>Under $1,000</option>
-              <option>$1,000 – $5,000</option>
-              <option>$5,000 – $15,000</option>
-              <option>$15,000+</option> -->
-              <option>Let's discuss</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="message">Message</label>
-            <textarea id="message" rows="5" placeholder="Tell me about your project, goals, and timeline..." required></textarea>
-          </div>
-          <button type="submit" class="btn-submit">
-            <span>Send Message</span>
-            <i class="fas fa-paper-plane"></i>
-          </button>
-        </form>
+            <button type="submit" class="btn-submit">
+              <span>Send Message</span>
+              <i class="fas fa-paper-plane" aria-hidden="true"></i>
+            </button>
+          </form>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <!-- ===== FOOTER ===== -->
   <footer class="footer">
-    <div class="container">
-      <div class="footer-inner">
-        <div class="footer-brand">
-          <span class="nav-logo">KB<span class="logo-dot">.</span></span>
-          <p>Crafting intelligent Python systems<br>with warmth &amp; care.</p>
-        </div>
-        <div class="footer-links">
-          <a href="#about">About</a>
-          <a href="#services">Services</a>
-          <a href="#projects">Projects</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <div class="footer-copy">
-          <p>© 2026 Kaushal Bhuju · Grown with <span class="heart">♥</span> in Kathmandu</p>
-          <a href="#hero" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
-        </div>
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#hero" class="nav-logo" style="color:#fff;">
+          <span class="logo-mark">KB</span>
+          <span>Kaushal Bhuju</span>
+        </a>
+        <p>Python &amp; Django Developer · Bhaktapur, Nepal</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="resume.html">Resume</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-copy">
+        <span>&copy; 2026 Kaushal Bhuju</span>
+        <a href="#hero" class="back-top" aria-label="Back to top"><i class="fas fa-arrow-up" aria-hidden="true"></i></a>
       </div>
     </div>
   </footer>
-
-  <!-- Custom cursor -->
-  <div class="cursor" id="cursor"></div>
-  <div class="cursor-ring" id="cursorRing"></div>
 
   <script src="script.js"></script>
 </body>

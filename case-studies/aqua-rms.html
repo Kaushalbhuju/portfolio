@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study: AQUA Recruitment Management System — Kaushal Bhuju</title>
+  <meta name="description" content="Case study of the AQUA Recruitment Management System built with Python, Django, PostgreSQL, and Linux VPS.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav class="navbar scrolled" aria-label="Case study navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-mark">KB</span>
+        <span>Kaushal Bhuju</span>
+      </a>
+      <div class="nav-actions">
+        <a href="https://sswacademynepal.com/" target="_blank" rel="noopener noreferrer" class="btn-nav">
+          Visit Live Site <i class="fas fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="cs-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="cs-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Portfolio</a>
+        <div class="section-label">Case Study 01 · Management System</div>
+        <h1 class="section-title">AQUA Recruitment Management System</h1>
+        <p class="section-sub">A Django &amp; PostgreSQL platform built to structure recruitment workflows, candidate records, and internal office administration.</p>
+
+        <div class="cs-meta-grid">
+          <div class="cs-meta-item"><span>Role</span><strong>IT / Web Application Developer</strong></div>
+          <div class="cs-meta-item"><span>Organization</span><strong>Aqua Education &amp; Training Academy</strong></div>
+          <div class="cs-meta-item"><span>Stack</span><strong>Python, Django, PostgreSQL</strong></div>
+          <div class="cs-meta-item"><span>Hosting</span><strong>Linux VPS + Gunicorn</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="cs-content">
+      <div class="container">
+        <section class="cs-section">
+          <h2><i class="fas fa-bullseye" aria-hidden="true"></i> Problem &amp; User Context</h2>
+          <p>Internal recruitment and training administration relied on fragmented records and manual coordination across office staff. Stakeholders needed a centralized, database-backed web system where candidate information, recruitment stages, and administrative records could be tracked consistently.</p>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-balance-scale" aria-hidden="true"></i> Constraints &amp; Tradeoffs</h2>
+          <ul>
+            <li><strong>Operational reliability over complexity:</strong> Chosen Django's monolithic architecture with server-rendered templates and Django Admin rather than a split SPA, enabling faster iteration and simpler maintenance.</li>
+            <li><strong>VPS resource efficiency:</strong> Tuned Gunicorn worker counts and PostgreSQL queries to run smoothly on a cost-effective Linux VPS environment.</li>
+            <li><strong>Stakeholder-driven schema:</strong> Designed relational models to reflect real office workflows while keeping future feature additions straightforward.</li>
+          </ul>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-project-diagram" aria-hidden="true"></i> Architecture &amp; Data Flow</h2>
+          <p>Incoming requests pass through Nginx reverse proxy to Gunicorn workers serving Django views, backed by PostgreSQL for persistent relational data.</p>
+          <div class="arch-diagram">
+            <div class="arch-node"><strong>Client Browser</strong><span>Staff &amp; Admin Portals</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>Linux VPS + Nginx</strong><span>TLS &amp; Static Assets</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>Gunicorn + Django</strong><span>Workflows &amp; Auth</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>PostgreSQL</strong><span>Candidate &amp; Admin Data</span></div>
+          </div>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-check-circle" aria-hidden="true"></i> Results &amp; Lessons Learned</h2>
+          <ul>
+            <li>Centralized candidate and recruitment administration into a single live system at <a href="https://sswacademynepal.com/" target="_blank" rel="noopener noreferrer" style="color:var(--teal);text-decoration:underline;">sswacademynepal.com</a>.</li>
+            <li>Improved day-to-day office coordination by aligning database workflows directly with staff feedback.</li>
+            <li>Reinforced the importance of proactive Linux VPS monitoring, backups, and clear error logging in production.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>

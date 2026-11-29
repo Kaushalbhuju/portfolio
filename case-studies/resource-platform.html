@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Case Study: Online Resource Sharing Platform — Kaushal Bhuju</title>
+  <meta name="description" content="Case study of an educational Online Resource Sharing Platform built with Python and Django.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <nav class="navbar scrolled" aria-label="Case study navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-logo">
+        <span class="logo-mark">KB</span>
+        <span>Kaushal Bhuju</span>
+      </a>
+      <div class="nav-actions">
+        <a href="https://github.com/Kaushalbhuju/Online-Resource-Sharing-Platform-" target="_blank" rel="noopener noreferrer" class="btn-nav">
+          <i class="fab fa-github" aria-hidden="true"></i> View Repository
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <header class="cs-hero">
+      <div class="container">
+        <a href="../index.html#projects" class="cs-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Portfolio</a>
+        <div class="section-label">Case Study 03 · Educational Platform</div>
+        <h1 class="section-title">Online Resource Sharing Platform</h1>
+        <p class="section-sub">A Python and Django web application designed to streamline academic resource sharing and support automated content recommendations.</p>
+
+        <div class="cs-meta-grid">
+          <div class="cs-meta-item"><span>Role</span><strong>Full-Stack Python Developer</strong></div>
+          <div class="cs-meta-item"><span>Domain</span><strong>Education &amp; Learning</strong></div>
+          <div class="cs-meta-item"><span>Stack</span><strong>Python, Django, SQLite</strong></div>
+          <div class="cs-meta-item"><span>Repository</span><strong>GitHub Open Source</strong></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="cs-content">
+      <div class="container">
+        <section class="cs-section">
+          <h2><i class="fas fa-bullseye" aria-hidden="true"></i> Problem &amp; User Context</h2>
+          <p>Students frequently share notes, PDFs, and study guides across scattered chat groups where materials quickly get lost. The goal was to provide a structured platform where learners can upload, categorize, and discover relevant educational resources effortlessly.</p>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-balance-scale" aria-hidden="true"></i> Constraints &amp; Tradeoffs</h2>
+          <ul>
+            <li><strong>Lightweight recommendation logic:</strong> Implemented metadata and category-driven recommendations directly in Python/Django so the platform runs without heavy external ML infrastructure.</li>
+            <li><strong>Structured upload validation:</strong> Enforced file-type and metadata tagging at upload time to keep search and recommendations accurate.</li>
+          </ul>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-project-diagram" aria-hidden="true"></i> Architecture &amp; Data Flow</h2>
+          <div class="arch-diagram">
+            <div class="arch-node"><strong>Student User</strong><span>Upload &amp; Browse</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>Django App</strong><span>Auth &amp; Categorization</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>Recommendation Engine</strong><span>Topic &amp; Tag Matching</span></div>
+            <div class="arch-arrow">→</div>
+            <div class="arch-node"><strong>Database + Media</strong><span>Resources &amp; Metadata</span></div>
+          </div>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-check-circle" aria-hidden="true"></i> Results &amp; Lessons Learned</h2>
+          <ul>
+            <li>Simplified resource discovery by pairing structured categorization with automated related-content suggestions.</li>
+            <li>Demonstrated clean Django model relationships and reusable template architecture, published open source on GitHub.</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
