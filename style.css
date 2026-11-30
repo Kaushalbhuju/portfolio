@@ -249,6 +249,15 @@ button, input, select, textarea { font-family: inherit; }
   border-radius: 9px;
 }
 
+.logo-img {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--teal);
+  flex-shrink: 0;
+}
+
 .nav-links {
   display: flex;
   align-items: center;

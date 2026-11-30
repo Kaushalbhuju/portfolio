@@ -129,10 +129,10 @@ contactForm?.addEventListener('submit', async e => {
   }
 
   const payload = {
-    name: contactForm.name.value.trim(),
-    email: contactForm.email.value.trim(),
-    inquiry: contactForm.inquiry.value,
-    message: contactForm.message.value.trim()
+    name: document.getElementById('name').value.trim(),
+    email: document.getElementById('email').value.trim(),
+    inquiry: document.getElementById('inquiry').value,
+    message: document.getElementById('message').value.trim()
   };
 
   btn.innerHTML = '<span>Sending...</span><i class="fas fa-circle-notch fa-spin" aria-hidden="true"></i>';
@@ -151,8 +151,15 @@ contactForm?.addEventListener('submit', async e => {
     });
 
     if (!res.ok) {
-      const errText = await res.text();
-      throw new Error(errText || `Request failed with status ${res.status}`);
+      let errMsg = `Request failed (${res.status})`;
+      try {
+        const errJson = await res.json();
+        errMsg = errJson.message || errJson.error || errMsg;
+      } catch (_) {
+        const errText = await res.text();
+        if (errText) errMsg = errText;
+      }
+      throw new Error(errMsg);
     }
 
     btn.innerHTML = '<span>Message Sent</span><i class="fas fa-check" aria-hidden="true"></i>';
@@ -174,7 +181,7 @@ contactForm?.addEventListener('submit', async e => {
     btn.disabled = false;
     if (formStatus) {
       formStatus.className = 'form-status error';
-      formStatus.textContent = 'Could not send message right now. Please try again or email directly.';
+      formStatus.textContent = `Could not send message: ${err.message}`;
     }
   }
 });
