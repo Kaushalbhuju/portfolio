@@ -109,27 +109,74 @@ if (contribGrid) {
   }
 }
 
+/* ===== SUPABASE CONFIG ===== */
+const SUPABASE_URL = 'https://vhxqewsbbxzyumeaksqo.supabase.co';
+const SUPABASE_KEY = 'sb_publishable_kKHDjBwX6xoCAc-5WzKv3w_rGaY5-FG';
+const SUPABASE_TABLE = 'contact_messages';
+
 /* ===== CONTACT FORM ===== */
 const contactForm = document.getElementById('contactForm');
-contactForm?.addEventListener('submit', e => {
+const formStatus  = document.getElementById('formStatus');
+
+contactForm?.addEventListener('submit', async e => {
   e.preventDefault();
   const btn = contactForm.querySelector('.btn-submit');
   const original = btn.innerHTML;
 
+  if (formStatus) {
+    formStatus.className = 'form-status';
+    formStatus.textContent = '';
+  }
+
+  const payload = {
+    name: contactForm.name.value.trim(),
+    email: contactForm.email.value.trim(),
+    inquiry: contactForm.inquiry.value,
+    message: contactForm.message.value.trim()
+  };
+
   btn.innerHTML = '<span>Sending...</span><i class="fas fa-circle-notch fa-spin" aria-hidden="true"></i>';
   btn.disabled = true;
 
-  setTimeout(() => {
+  try {
+    const res = await fetch(`${SUPABASE_URL}/rest/v1/${SUPABASE_TABLE}`, {
+      method: 'POST',
+      headers: {
+        'apikey': SUPABASE_KEY,
+        'Authorization': `Bearer ${SUPABASE_KEY}`,
+        'Content-Type': 'application/json',
+        'Prefer': 'return=minimal'
+      },
+      body: JSON.stringify(payload)
+    });
+
+    if (!res.ok) {
+      const errText = await res.text();
+      throw new Error(errText || `Request failed with status ${res.status}`);
+    }
+
     btn.innerHTML = '<span>Message Sent</span><i class="fas fa-check" aria-hidden="true"></i>';
     btn.style.background = '#059669';
+    if (formStatus) {
+      formStatus.className = 'form-status success';
+      formStatus.textContent = 'Thanks for reaching out! Your message has been received.';
+    }
+    contactForm.reset();
 
     setTimeout(() => {
       btn.innerHTML = original;
       btn.style.background = '';
       btn.disabled = false;
-      contactForm.reset();
     }, 2600);
-  }, 1000);
+  } catch (err) {
+    console.error('Supabase form submission error:', err);
+    btn.innerHTML = original;
+    btn.disabled = false;
+    if (formStatus) {
+      formStatus.className = 'form-status error';
+      formStatus.textContent = 'Could not send message right now. Please try again or email directly.';
+    }
+  }
 });
 
 /* ===== SCROLL SPY ===== */
