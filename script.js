@@ -6,9 +6,9 @@
 
 /* ===== CONFIGURABLE DATA ARRAYS ===== */
 const ROLES = [
-  'Python & Django Developer',
-  'Backend & Web Application Developer',
-  'Linux VPS & Deployment Specialist'
+  'Python & Django Developer | Backend Development | API Integration | Linux Server Administration',
+  'Python Developer | Django Developer',
+  'Backend Developer | Web Application Developer'
 ];
 
 /* ===== NAVBAR & MOBILE MENU ===== */

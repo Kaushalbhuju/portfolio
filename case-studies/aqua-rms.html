@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Case Study: AQUA Recruitment Management System — Kaushal Bhuju</title>
-  <meta name="description" content="Case study of the AQUA Recruitment Management System built with Python, Django, PostgreSQL, and Linux VPS.">
+  <title>AQUA Recruitment Management System — Case Study | Kaushal Bhuju</title>
+  <meta name="description" content="A collaborative Django recruitment and office management system with candidate workflows, REST APIs, PostgreSQL, and Linux VPS deployment.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -30,15 +30,15 @@
     <header class="cs-hero">
       <div class="container">
         <a href="../index.html#projects" class="cs-back"><i class="fas fa-arrow-left" aria-hidden="true"></i> Back to Portfolio</a>
-        <div class="section-label">Case Study 01 · Management System</div>
+        <div class="section-label">Featured Project · Recruitment &amp; Office Management</div>
         <h1 class="section-title">AQUA Recruitment Management System</h1>
-        <p class="section-sub">A Django &amp; PostgreSQL platform built to structure recruitment workflows, candidate records, and internal office administration.</p>
+        <p class="section-sub">A web-based system developed to streamline candidate registration, recruitment operations, and internal administrative workflows.</p>
 
         <div class="cs-meta-grid">
-          <div class="cs-meta-item"><span>Role</span><strong>IT / Web Application Developer</strong></div>
-          <div class="cs-meta-item"><span>Organization</span><strong>Aqua Education &amp; Training Academy</strong></div>
-          <div class="cs-meta-item"><span>Stack</span><strong>Python, Django, PostgreSQL</strong></div>
-          <div class="cs-meta-item"><span>Hosting</span><strong>Linux VPS + Gunicorn</strong></div>
+          <div class="cs-meta-item"><span>Role</span><strong>IT / Web Developer</strong></div>
+          <div class="cs-meta-item"><span>Organization</span><strong>Aqua Education and Training Academy Pvt. Ltd.</strong></div>
+          <div class="cs-meta-item"><span>Duration</span><strong>January–November 2026</strong></div>
+          <div class="cs-meta-item"><span>Contribution</span><strong>Collaborative development</strong></div>
         </div>
       </div>
     </header>
@@ -46,40 +46,93 @@
     <div class="cs-content">
       <div class="container">
         <section class="cs-section">
-          <h2><i class="fas fa-bullseye" aria-hidden="true"></i> Problem &amp; User Context</h2>
-          <p>Internal recruitment and training administration relied on fragmented records and manual coordination across office staff. Stakeholders needed a centralized, database-backed web system where candidate information, recruitment stages, and administrative records could be tracked consistently.</p>
+          <h2><i class="fas fa-layer-group" aria-hidden="true"></i> Project Overview</h2>
+          <p>The AQUA Recruitment Management System brings candidate registration and records, recruitment pipeline tracking, access control, and office administration into a web-based application. It also provides API functionality for operational requirements.</p>
+          <p>This was collaborative work. My contribution focused on backend development, API integration, database operations, recruitment and administrative workflows, version control, deployment, and application maintenance.</p>
         </section>
 
         <section class="cs-section">
-          <h2><i class="fas fa-balance-scale" aria-hidden="true"></i> Constraints &amp; Tradeoffs</h2>
-          <ul>
-            <li><strong>Operational reliability over complexity:</strong> Chosen Django's monolithic architecture with server-rendered templates and Django Admin rather than a split SPA, enabling faster iteration and simpler maintenance.</li>
-            <li><strong>VPS resource efficiency:</strong> Tuned Gunicorn worker counts and PostgreSQL queries to run smoothly on a cost-effective Linux VPS environment.</li>
-            <li><strong>Stakeholder-driven schema:</strong> Designed relational models to reflect real office workflows while keeping future feature additions straightforward.</li>
-          </ul>
+          <h2><i class="fas fa-bullseye" aria-hidden="true"></i> Problem and Objective</h2>
+          <p>Recruitment and office operations require consistent candidate records, clear visibility into candidate progress, and administrative tools for staff. The objective was to provide a centralized system for candidate management and recruitment workflows, with role-specific access and supporting APIs.</p>
         </section>
 
         <section class="cs-section">
-          <h2><i class="fas fa-project-diagram" aria-hidden="true"></i> Architecture &amp; Data Flow</h2>
-          <p>Incoming requests pass through Nginx reverse proxy to Gunicorn workers serving Django views, backed by PostgreSQL for persistent relational data.</p>
-          <div class="arch-diagram">
-            <div class="arch-node"><strong>Client Browser</strong><span>Staff &amp; Admin Portals</span></div>
-            <div class="arch-arrow">→</div>
-            <div class="arch-node"><strong>Linux VPS + Nginx</strong><span>TLS &amp; Static Assets</span></div>
-            <div class="arch-arrow">→</div>
-            <div class="arch-node"><strong>Gunicorn + Django</strong><span>Workflows &amp; Auth</span></div>
-            <div class="arch-arrow">→</div>
-            <div class="arch-node"><strong>PostgreSQL</strong><span>Candidate &amp; Admin Data</span></div>
+          <h2><i class="fas fa-code" aria-hidden="true"></i> Technologies Used</h2>
+          <div class="cs-tech-list" aria-label="Project technologies">
+            <span>Python</span><span>Django</span><span>Django REST Framework</span><span>PostgreSQL</span><span>Linux</span><span>Gunicorn</span><span>Git</span>
           </div>
         </section>
 
         <section class="cs-section">
-          <h2><i class="fas fa-check-circle" aria-hidden="true"></i> Results &amp; Lessons Learned</h2>
+          <h2><i class="fas fa-list-check" aria-hidden="true"></i> Key Features</h2>
+          <div class="cs-feature-grid">
+            <article class="cs-feature">
+              <h3>Candidate Registration and Management</h3>
+              <p>Register candidate information and maintain centralized records for administrative workflows.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Recruitment Pipeline and Status Tracking</h3>
+              <p>Track candidates through recruitment stages and manage their progress and status.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Role-Based Access Control</h3>
+              <p>Support different permissions and functionality for staff, managers, and administrative users.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Attendance and Payment-Related APIs</h3>
+              <p>Provide API functionality for attendance management and payment-related operations.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Administrative Dashboards</h3>
+              <p>Offer centralized interfaces for management and day-to-day operational oversight.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Django REST Framework Integration</h3>
+              <p>Develop and integrate REST APIs for communication between application components.</p>
+            </article>
+            <article class="cs-feature">
+              <h3>Linux VPS Deployment</h3>
+              <p>Run the application on a Linux VPS with Gunicorn configuration and ongoing server maintenance.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-user-gear" aria-hidden="true"></i> My Responsibilities</h2>
           <ul>
-            <li>Centralized candidate and recruitment administration into a single live system at <a href="https://sswacademynepal.com/" target="_blank" rel="noopener noreferrer" style="color:var(--teal);text-decoration:underline;">sswacademynepal.com</a>.</li>
-            <li>Improved day-to-day office coordination by aligning database workflows directly with staff feedback.</li>
-            <li>Reinforced the importance of proactive Linux VPS monitoring, backups, and clear error logging in production.</li>
+            <li>Developed backend application features using Python and Django.</li>
+            <li>Developed and integrated REST API functionality, including attendance and payment-related APIs.</li>
+            <li>Handled database operations using Django ORM and PostgreSQL.</li>
+            <li>Implemented recruitment and administrative workflow features as part of a collaborative project.</li>
+            <li>Used Git for version control and the deployment workflow.</li>
+            <li>Deployed and maintained the application on a Linux VPS using Gunicorn.</li>
           </ul>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-diagram-project" aria-hidden="true"></i> Technical Implementation</h2>
+          <p>The application uses Django for backend web development and Django ORM with PostgreSQL for relational data operations. Django REST Framework supports API development and integration for operational requirements. Recruitment and administrative workflows are organized within the application, with role-specific access for different users.</p>
+          <p>Git supports source control and deployment workflow. Gunicorn serves the Django application in the Linux VPS environment.</p>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-server" aria-hidden="true"></i> Deployment</h2>
+          <p>The application is hosted on a Linux VPS. My deployment and maintenance work included configuring Gunicorn to run the Django application and supporting ongoing application and server administration.</p>
+          <p>Project site: <a href="https://sswacademynepal.com/" target="_blank" rel="noopener noreferrer" style="color:var(--teal);text-decoration:underline;">sswacademynepal.com</a></p>
+        </section>
+
+        <section class="cs-section">
+          <h2><i class="fas fa-chart-line" aria-hidden="true"></i> Results and Learning</h2>
+          <p>The system provides a centralized place for candidate records and recruitment progress, alongside role-specific administrative workflows and API functionality. Working on the project gave me practical experience connecting Django backend development, relational database operations, REST APIs, and Linux VPS deployment and maintenance.</p>
+        </section>
+
+        <section class="cs-section" aria-labelledby="aqua-gallery-heading">
+          <h2 id="aqua-gallery-heading"><i class="fas fa-images" aria-hidden="true"></i> Application Screenshots</h2>
+          <div class="cs-gallery-grid">
+            <div class="cs-gallery-placeholder">
+              <div><i class="fas fa-image" aria-hidden="true"></i>Application screenshots will be added here.</div>
+            </div>
+          </div>
         </section>
       </div>
     </div>
